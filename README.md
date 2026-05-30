@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/BianCang-Reasoner-扁仓-orange?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMSAxNy45M2MtMy45NS0uNDktNy0zLjg1LTctNy45MyAwLS40NC4wNC0uODguMTEtMS4zMWw0Ljg5IDQuODlWMTQuNWMwIC44My42NyAxLjUgMS41IDEuNXMuNS0uNjcuNS0xLjV2LTJoMmMuNTUgMCAxLS40NSAxLTFzLS40NS0xLTEtMWgtMnYtMmMwLS41NS0uNDUtMS0xLTFzLTEgLjQ1LTEgMXYxaC0yVjcuNWMwLS44My0uNjctMS41LTEuNS0xLjVTNS41IDYuNjcgNS41IDcuNXYyLjA5bC00LjM5LTQuMzlDMy4wNCA3LjY4IDQuMjUgNS4zNiA2LjExIDMuNzJsNC44OSA0Ljg5VjcuNWMwLS44My42Ny0xLjUgMS41LTEuNXMxLjUuNjcgMS41IDEuNXYyLjA5bDQuODkgNC44OUMxNy45NiAxNi42NCAxNi43NSA4Ljk2IDE0Ljg5IDEwLjY0TDEwIDUuNzV2Mi4wOUM2LjQgOC45MSAzLjUgMTIuNTUgMy41IDE2Ljc0YzAgMy4zMSAxLjg5IDYuMTggNC42MyA3LjQ5LS40Ny0uMy0uODgtLjY4LTEuMjMtMS4xM3pNMTIgMjJjLTIuMjEgMC00LjIxLS43Mi01Ljg2LTEuOTMuNzctLjE0IDEuNS0uNDkgMi4wOS0xLjAybDIuNzctMi43N3YyLjA5YzEuMDEtLjI4IDEuOTYtLjc5IDIuNzctMS41M2wtMi43Ny0yLjc3djIuMDljLjY3LS4yIDEuMzEtLjQ3IDEuOTItLjgxbC0xLjkyLTEuOTJ2Mi4wOWMuNDctLjE4LjkyLS40IDEuMzUtLjY0bC0xLjM1LTEuMzV2Mi4wOWMuMzktLjE5Ljc3LS40IDEuMTMtLjYzbC0xLjEzLTEuMTN2Mi4wOWMuMy0uMTcuNTgtLjM2Ljg2LS41NWwtLjg2LS44NnYyLjA5Yy4yLS4xMy4zOS0uMjcuNTgtLjQxbC0uNTgtLjU4VjIyeiIvPjwvc3ZnPg==" height="28">
-
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=flat-square)](https://opensource.org/licenses/Apache-2.0)
 [![Model](https://img.shields.io/badge/🤗-HuggingFace-yellow?style=flat-square)](https://huggingface.co/XenonAesir/BianCang-Reasoner-7B-Instruct)
 [![Model](https://img.shields.io/badge/🤖-ModelScope-purple?style=flat-square)](https://www.modelscope.cn/models/XenonAesir/BianCang-Reasoner-7B-Instruct)
@@ -51,7 +49,7 @@
 ## 📑 目录
 
 - [📖 项目简介](#-项目简介)
-- [🔥 核心亮点](#-核心亮点)
+- [📊 评测结果](#-评测结果)
 - [📥 模型下载](#-模型下载)
 - [🚀 快速开始](#-快速开始)
 - [📊 评测结果](#-评测结果)
@@ -72,92 +70,18 @@
 
 模型以 [BianCang-Qwen2.5-7B-Instruct](https://huggingface.co/XenonAesir/BianCang-Qwen2.5-7B-Instruct) 为基础，通过**知识蒸馏（Knowledge Distillation）** 将 [DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) (671B) 的结构化推理能力迁移至小型领域模型中，在保持 **7B 参数规模**的同时，赋予模型透明、可解释的中医辨证推理能力。
 
-<table>
-<tr>
-<td width="50%">
-
-### 🎯 设计目标
-
-- 🏠 **消费级部署** — 能在个人电脑、甚至移动设备上运行
-- 🔒 **隐私优先** — 所有健康数据不离开用户设备
-- 🩺 **中医专精** — 聚焦 TCM 辨证论治，非通用聊天模型
-- 💡 **可解释性** — 输出包含推理过程，非黑盒预测
-
-</td>
-<td width="50%">
-
-### ✨ 适用场景
-
-- 📱 个人中医健康咨询助手
-- 🏥 基层医疗机构辅助诊断
-- 📚 中医教育与规培
-- 🔬 TCM 方向 NLP 研究基线
-
-</td>
-</tr>
-</table>
-
 ---
 
-## 🔥 核心亮点
+## 📊 评测结果
 
-<div align="center">
+> **BianCang-Reasoner-7B** 在中医知识问答（CMB 执业医师考试）和临床辨证推理上全面超越同规模模型。
+>
+> - 多选题 **87.09 F1**（CoD），单选题 **75.20 F1**（CoD）
+> - 临床辨证推理 **8.67 平均分**（CoT，DeepSeek-v3 评分），逼近教师模型 DeepSeek-R1-671B
+> - 以 Kimi-K2 独立评分达 **8.53 平均分**（CoT），显著优于所有 7B 基线
+> - CoT 擅长深度辨证，CoD 擅长知识记忆型问答，双模式互补
 
-| 🧠 结构化推理 | ⚡ 轻量高效 | 🩺 中医专精 | 🔒 隐私安全 |
-|:---:|:---:|:---:|:---:|
-| 支持 CoT / CoD 双模式 | 仅 7B 参数，4-bit 量化 | TCM 知识问答 SOTA | 完全本地部署 |
-| 思维过程透明可读 | 显存仅 ~5.48 GB | 辨证推理业界领先 | 数据不出设备 |
-
-</div>
-
-<br>
-
-<table>
-<tr>
-<td width="25%" align="center">
-
-### 🧠 结构化推理
-
-支持 **思维链 (CoT)** 和 **简洁思维链 (CoD)** 双模式生成，推理过程**透明可审计**。
-
-</td>
-<td width="25%" align="center">
-
-### ⚡ 轻量化
-
-**7B 参数**，支持 **4-bit 量化**，显存仅 **~5.48 GB**，消费级 GPU 实时运行。
-
-</td>
-<td width="25%" align="center">
-
-### 🩺 中医专精
-
-中医知识问答和辨证推理评测中**全面优于**同规模主流开源模型。
-
-</td>
-<td width="25%" align="center">
-
-### 🔒 隐私保护
-
-**完全本地部署**，所有健康数据不离开用户设备，无需联网。
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-| 指标 | 数值 |
-|:---|:---:|
-| 🚀 首 Token 延迟 | **0.11s** |
-| 📊 推理吞吐量 | **114 tokens/s** |
-| 💾 4-bit 显存占用 | **~5.48 GB** |
-| 🎯 参数规模 | **7B** |
-| 🧮 推理引擎 | **vLLM** |
-
-</div>
+下方为完整评测对比表。
 
 ---
 
